@@ -5,7 +5,8 @@ The Primary goal for this website is to provide all the ongoing and upcoming eve
 * Adopting the existing technologies in an efficient way to empower the look and feel.
 
 ## More tightly integrated and branded system
-	The planned web framework weaves together numerous substance administration frameworks under once reliably marked personality. The updated venture will likewise include consolidating the greater part of the subsystems into one incorporated experience.
+The planned web framework weaves together numerous substance administration frameworks under once reliably marked personality. The updated venture will likewise include consolidating the greater part of the subsystems into one incorporated experience.
+
 ## What We Achieved As a team
 We managed to create a fully functioning website for Stem educated students ”ACCESS” using a combination of HTML5, CSS, JavaScript, and Bootstrap. The site has all of the necessary features as discussed above. The website has a clean, simple index with easy to use navigation allowing users to quickly and easily find pertinent information, fill out information in order to subscribe for the program, and contact the heads of program if they have any questions that they can’t find the answers to on the website. 
 
@@ -34,7 +35,7 @@ Html5: HTML5 is the programming markup language of the Internet used for develop
 
 Html5 helped us to describing the contents and appearance of web pages.
 Few of the tags which we used are:
-* Heading Defines important Headings <h1>defines imp headings</h1> 
+* Heading Defines important Headings defines imp headings 
 * Style Styles the element <style>defines imp  
 * IMG Displays the images with size <img src=”*.jpg”/> 
 * Div It used as layout tool <div></div> 
